@@ -1,0 +1,1 @@
+# In this section we will cover next challenge which will encourage you to learn new things
